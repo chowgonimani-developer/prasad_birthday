@@ -78,3 +78,17 @@ document.querySelectorAll(".gallery img").forEach(photo => {
         });
     });
 });
+// PASSWORD PROTECTION
+const correctPassword = "mounikaisintelligent";
+
+function unlockWebsite() {
+    const enteredPassword =
+        document.getElementById("secretPassword").value;
+
+    if (enteredPassword === correctPassword) {
+        document.getElementById("passwordScreen").style.display = "none";
+    } else {
+        document.getElementById("passwordError").textContent =
+            "Incorrect password! Try again ❤️";
+    }
+}
