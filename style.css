@@ -216,3 +216,48 @@ button:hover {
         height: 250px;
     }
 }
+/* PASSWORD SCREEN */
+#passwordScreen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #190b2c, #8e356b, #ff8fab);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.password-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px 25px;
+    border-radius: 25px;
+    text-align: center;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 10px 40px #00000050;
+}
+
+.password-box h1 {
+    font-size: 30px;
+}
+
+.password-box input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.password-box button {
+    width: 100%;
+}
+
+#passwordError {
+    color: #ffe0e0;
+    font-weight: bold;
+}
