@@ -4,28 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Birthday Prasad ❤️</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="passwordScreen">
+        <div class="password-box">
+            <h1>❤️ A Little Surprise for You ❤️</h1>
+            <h2>Welcome, Mounika!</h2>
+            <p>Enter our secret password to unlock your surprise 🎁</p>
+
+            <input type="password" id="secretPassword"
+                   placeholder="Enter Secret Password">
+
+            <button onclick="unlockWebsite()">Unlock My Surprise 🔐</button>
+
+            <p id="passwordError"></p>
+        </div>
+    </div>
 
     <audio id="backgroundMusic" loop>
         <source src="assets/music/romantic.mp3" type="audio/mpeg">
     </audio>
 
     <button id="musicBtn">🎵 Play Music</button>
-
     <div class="hearts"></div>
 
-    <!-- PAGE 1: WELCOME -->
+    <!-- PAGE 1 -->
     <section id="welcome" class="page">
         <h1>Happy Birthday, My Love ❤️</h1>
         <h2>Dear Prasad</h2>
-        <p>Every love story is beautiful, but ours is my favourite.</p>
+        <p>Every bonding is beautiful, but ours is my favourite.</p>
         <p>With love, Mounika ❤️</p>
         <button onclick="showPage('cake')">Open Your Surprise 🎁</button>
     </section>
 
-    <!-- PAGE 2: CAKE -->
+    <!-- PAGE 2 -->
     <section id="cake" class="page">
         <h1>A Birthday Cake For You 🎂</h1>
         <div class="cake">🎂</div>
@@ -33,26 +48,19 @@
         <button onclick="showPage('letter')">Continue ❤️</button>
     </section>
 
-    <!-- PAGE 3: LOVE LETTER -->
+    <!-- PAGE 3 -->
     <section id="letter" class="page">
         <h1>A Letter From My Heart 💌</h1>
         <div class="letter">
             <p>My Dearest Prasad,</p>
-            <p>
-                You are one of the most beautiful parts of my life.
-                Since we began our journey together in 2021,
-                every moment has become a special memory.
-            </p>
-            <p>
-                Thank you for your love, care, support and for
-                being beside me. I am grateful to have you in my life.
-            </p>
+            <p>Since we began our journey together in 2021, every moment has become a special memory.</p>
+            <p>Thank you for your love, care, support and for being beside me.</p>
             <p>Forever yours,<br>Mounika ❤️</p>
         </div>
         <button onclick="showPage('timeline')">Our Journey 💕</button>
     </section>
 
-    <!-- PAGE 4: TIMELINE -->
+    <!-- PAGE 4 -->
     <section id="timeline" class="page">
         <h1>Our Beautiful Journey ❤️</h1>
         <div class="timeline">
@@ -66,7 +74,7 @@
         <button onclick="showPage('gallery')">Our Memories 📸</button>
     </section>
 
-    <!-- PAGE 5: PHOTO GALLERY -->
+    <!-- PAGE 5 -->
     <section id="gallery" class="page">
         <h1>Our Beautiful Memories 📸</h1>
         <div class="gallery">
@@ -80,7 +88,7 @@
         <button onclick="showPage('final')">One Last Surprise 🎁</button>
     </section>
 
-    <!-- PAGE 6: FINAL SURPRISE -->
+    <!-- PAGE 6 -->
     <section id="final" class="page">
         <h1>Happy Birthday Once Again, Prasad! 🎉</h1>
         <h2>You are my today and all of my tomorrows. ❤️</h2>
@@ -88,6 +96,6 @@
         <h1>❤️ Forever Together ❤️</h1>
     </section>
 
-    <script src="js/script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
