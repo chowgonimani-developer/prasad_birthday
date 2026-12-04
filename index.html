@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Prasad ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music/romantic.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn">🎵 Play Music</button>
+
+    <div class="hearts"></div>
+
+    <!-- PAGE 1: WELCOME -->
+    <section id="welcome" class="page">
+        <h1>Happy Birthday, My Love ❤️</h1>
+        <h2>Dear Prasad</h2>
+        <p>Every love story is beautiful, but ours is my favourite.</p>
+        <p>With love, Mounika ❤️</p>
+        <button onclick="showPage('cake')">Open Your Surprise 🎁</button>
+    </section>
+
+    <!-- PAGE 2: CAKE -->
+    <section id="cake" class="page">
+        <h1>A Birthday Cake For You 🎂</h1>
+        <div class="cake">🎂</div>
+        <p>Make a wish, my love!</p>
+        <button onclick="showPage('letter')">Continue ❤️</button>
+    </section>
+
+    <!-- PAGE 3: LOVE LETTER -->
+    <section id="letter" class="page">
+        <h1>A Letter From My Heart 💌</h1>
+        <div class="letter">
+            <p>My Dearest Prasad,</p>
+            <p>
+                You are one of the most beautiful parts of my life.
+                Since we began our journey together in 2021,
+                every moment has become a special memory.
+            </p>
+            <p>
+                Thank you for your love, care, support and for
+                being beside me. I am grateful to have you in my life.
+            </p>
+            <p>Forever yours,<br>Mounika ❤️</p>
+        </div>
+        <button onclick="showPage('timeline')">Our Journey 💕</button>
+    </section>
+
+    <!-- PAGE 4: TIMELINE -->
+    <section id="timeline" class="page">
+        <h1>Our Beautiful Journey ❤️</h1>
+        <div class="timeline">
+            <p>💜 2021 – Our Journey Began</p>
+            <p>💜 2022 – Beautiful Memories</p>
+            <p>💜 2023 – Growing Together</p>
+            <p>💜 2024 – Stronger Together</p>
+            <p>💜 2025 – More Memories</p>
+            <p>💜 2026 – Still Choosing Each Other</p>
+        </div>
+        <button onclick="showPage('gallery')">Our Memories 📸</button>
+    </section>
+
+    <!-- PAGE 5: PHOTO GALLERY -->
+    <section id="gallery" class="page">
+        <h1>Our Beautiful Memories 📸</h1>
+        <div class="gallery">
+            <img src="assets/images/MP%20PIC1.jpeg" alt="Memory 1">
+            <img src="assets/images/MP%20PIC2.jpeg" alt="Memory 2">
+            <img src="assets/images/MP%20PIC3.jpeg" alt="Memory 3">
+            <img src="assets/images/MP%20PIC4.jpeg" alt="Memory 4">
+            <img src="assets/images/MP%20PIC5.jpeg" alt="Memory 5">
+            <img src="assets/images/MP%20PIC6.jpeg" alt="Memory 6">
+        </div>
+        <button onclick="showPage('final')">One Last Surprise 🎁</button>
+    </section>
+
+    <!-- PAGE 6: FINAL SURPRISE -->
+    <section id="final" class="page">
+        <h1>Happy Birthday Once Again, Prasad! 🎉</h1>
+        <h2>You are my today and all of my tomorrows. ❤️</h2>
+        <p>With endless love, Mounika.</p>
+        <h1>❤️ Forever Together ❤️</h1>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
